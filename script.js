@@ -160,8 +160,3 @@
     };
     const checkState = setInterval(() => { if (document.body) { clearInterval(checkState); UIView.createPanel(); } }, 500);
 })();
-
-
-<FollowUp>
-เมื่ออัปเดตไฟล์นี้ลงบนคลังออนไลน์เรียบร้อยแล้ว ส่ง **URL หน้าคลังเก็บโค้ด (GitHub Repository)** ของคุณมาให้ฉันตรวจสอบ เพื่อทำการสร้างสคริปต์ **Loader ต้นทาง** ลิงก์ตรงเข้าสู่ระบบเซิร์ฟเวอร์หลักของคุณได้เลยครับ «The Guy»
-</FollowUp>
